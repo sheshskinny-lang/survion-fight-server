@@ -1,0 +1,12 @@
+{
+  "description": "SURVION FIGHT server: accounts, profile sync, leaderboard, matchmaking queue + room codes WebSocket, update manifest. Zero dependencies.",
+  "engines": {
+    "node": ">=16"
+  },
+  "main": "server.js",
+  "name": "survion-fight-server",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "2.0.0"
+}
